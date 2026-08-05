@@ -25,9 +25,13 @@ Available now:
 | --- | --- |
 | `brace-depth` | Unclosed and unmatched braces, reported at the line that opened them |
 | `duplicate-fn` | Functions defined more than once within a single block |
+| `orphan-modules` | Test files on disk that no `mod` declaration references |
+| `enum-discriminants` | Enum variants resolving to the same discriminant value |
+
+In progress: a command line runner, a GitHub Action that reports findings on a pull request, and further checks for conflict markers, module root collisions and over-long `symbol_short!` literals.
 
 ### Contributing
 
 Contributions are welcome and the work is deliberately structured to make them easy to pick up. Every tool lives in its own folder with its own tests and fixtures, so a change touches one directory and reviews as a self-contained piece of work.
 
-Start with [CONTRIBUTING.md](https://github.com/Soro-Forge/soroban-forge/blob/main/CONTRIBUTING.md) and the [architecture notes](https://github.com/Soro-Forge/soroban-forge/blob/main/docs/ARCHITECTURE.md), then look through the [open issues](https://github.com/Soro-Forge/soroban-forge/issues).
+Start with [CONTRIBUTING.md](https://github.com/Soro-Forge/soroban-forge/blob/main/CONTRIBUTING.md) and the [architecture notes](https://github.com/Soro-Forge/soroban-forge/blob/main/docs/ARCHITECTURE.md), then look through the [open issues](https://github.com/Soro-Forge/soroban-forge/issues). Two are marked good first issue.
