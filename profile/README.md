@@ -1,4 +1,4 @@
-## Soro-Forge
+## Soro-merge
 
 Static analysis and repository-health tooling for [Soroban](https://developers.stellar.org/docs/build/smart-contracts/overview) smart contract projects.
 
@@ -17,7 +17,7 @@ The motivating case was a production Soroban contract in which one bad merge dup
 
 ### Projects
 
-**[soroban-merge-guard](https://github.com/Soro-Forge/soroban-merge-guard)** is a workspace of small, independent checks. Each check is a library crate that takes source text and returns findings with line numbers. Checks never depend on one another, so they can be written, reviewed and merged in parallel.
+**[soroban-mergeguard](https://github.com/Soro-merge/soroban-mergeguard)** is a workspace of small, independent checks. Each check is a library crate that takes source text and returns findings with line numbers. Checks never depend on one another, so they can be written, reviewed and merged in parallel.
 
 | Check | Detects |
 | --- | --- |
@@ -41,7 +41,7 @@ src/lib.rs:17: duplicate-fn: function `settle` is defined 2 times at lines 17, 8
 Output formats are text, JSON and GitHub workflow commands. A composite action at the repository root installs the CLI and annotates the pull request diff, so a repository can adopt the checks in one workflow step:
 
 ```yaml
-      - uses: Soro-Forge/soroban-merge-guard@v1
+      - uses: Soro-merge/soroban-mergeguard@v1
         with:
           path: contracts
 ```
@@ -56,4 +56,4 @@ The trade-off is honest: a text scanner understands less than a parser. Each che
 
 Contributions are welcome and the work is deliberately structured to make them easy to pick up. Every tool lives in its own folder with its own tests and fixtures, so a change touches one directory and reviews as a self-contained piece of work.
 
-Start with [CONTRIBUTING.md](https://github.com/Soro-Forge/soroban-merge-guard/blob/main/CONTRIBUTING.md) and the [architecture notes](https://github.com/Soro-Forge/soroban-merge-guard/blob/main/docs/ARCHITECTURE.md), then look through the [open issues](https://github.com/Soro-Forge/soroban-merge-guard/issues). We are exploring what is possible on Stellar and are happy to share the journey. Contributions of every kind are welcome, and every one is reviewed with care and appreciated.
+Start with [CONTRIBUTING.md](https://github.com/Soro-merge/soroban-mergeguard/blob/main/CONTRIBUTING.md) and the [architecture notes](https://github.com/Soro-merge/soroban-mergeguard/blob/main/docs/ARCHITECTURE.md), then look through the [open issues](https://github.com/Soro-merge/soroban-mergeguard/issues). We are exploring what is possible on Stellar and are happy to share the journey. Contributions of every kind are welcome, and every one is reviewed with care and appreciated.
